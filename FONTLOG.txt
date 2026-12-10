@@ -11,6 +11,22 @@ https://mikkopatama.com/eugenefont
 Change log
 ----------
 
+10 December 2026 (v. 1.441)
+
+Metadata update. Eugene is now built in Glyphs 4 and Eugene.json is generated with the SMuFL metadata script for Glyphs. The glyph drawings are unchanged from 1.44.
+
+- Fixed:
+	The small C clef alternate (U+F473) was named fClefSmall in the metadata, now correctly cClefSmall
+	Oversized notehead alternates are now listed as stylistic set ss05, replacing the old salt set
+	Removed an unused duplicate of noteheadDoubleWhole from the font
+
+- Added to metadata:
+	glyphAdvanceWidths for all glyphs
+	hBarThickness engraving default
+	Descriptions for optional glyphs (small staff and oversized alternates, parenthesized accidentals)
+	Ligatures for parenthesized accidentals
+
+
 28 July 2026 (v. 1.44)
 
 The big flag update. Since 1.42 saw new 8th note flags, this update brings new flags from 16th note flags all the way to 1024th note flags, so the style is now consistent and tidy.
