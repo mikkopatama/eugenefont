@@ -11,6 +11,31 @@ https://mikkopatama.com/eugenefont
 Change log
 ----------
 
+14 December 2026 (v. 1.45)
+
+Refinement update. Outlines were cleaned up across the font and a few glyphs were resized so they match their neighbours.
+
+- Added extreme points to the outlines of most glyphs. The shapes do not change, but the font renders and hints more reliably, especially at small sizes.
+
+- Modified:
+	coda (enlarged to match the segno)
+	restWhole (now the same size as restHalf)
+	noteheadHalf (smoother inner counter and outline)
+	noteheadHalfSmall
+	noteheadHalfOversized
+	noteheadHalfFilled
+	timeSig2, timeSig5 and timeSig6, with their turned and reversed forms (smoother outlines)
+	timeSigCut2
+	keyboardPedalUp (redrawn smaller and with heavier strokes, to match Ped.)
+
+- Added:
+	keyboardPedalSost
+	keyboardPedalS
+
+- Fixed:
+	Advance widths of ornamentPrecompAppoggTrill and ornamentPrecompTrillWithMordent now cover the whole glyph
+
+
 10 December 2026 (v. 1.441)
 
 Metadata update. Eugene is now built in Glyphs 4 and Eugene.json is generated with the SMuFL metadata script for Glyphs. The glyph drawings are unchanged from 1.44.
