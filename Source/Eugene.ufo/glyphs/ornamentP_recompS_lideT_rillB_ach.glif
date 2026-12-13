@@ -11,32 +11,50 @@ ornamentPrecompSlideTrillBach
       <point x="0" y="-142"/>
       <point x="97" y="-195"/>
       <point x="159" y="-237" type="curve" smooth="yes"/>
-      <point x="207" y="-269"/>
-      <point x="247" y="-286"/>
+      <point x="194" y="-260"/>
+      <point x="225" y="-276"/>
+      <point x="239" y="-276" type="curve" smooth="yes"/>
+      <point x="244" y="-276"/>
+      <point x="247" y="-274"/>
       <point x="247" y="-269" type="curve" smooth="yes"/>
       <point x="247" y="-252"/>
       <point x="60" y="-154"/>
       <point x="40" y="-72" type="curve" smooth="yes"/>
-      <point x="29" y="-25"/>
-      <point x="61" y="19"/>
+      <point x="39" y="-66"/>
+      <point x="38" y="-59"/>
+      <point x="38" y="-53" type="curve" smooth="yes"/>
+      <point x="38" y="-13"/>
+      <point x="66" y="26"/>
       <point x="100" y="67" type="curve" smooth="yes"/>
       <point x="107" y="75" type="line"/>
       <point x="164" y="132" type="line" smooth="yes"/>
-      <point x="171" y="139"/>
-      <point x="179" y="143"/>
+      <point x="168" y="136"/>
+      <point x="172" y="139"/>
+      <point x="176" y="139" type="curve" smooth="yes"/>
+      <point x="180" y="139"/>
+      <point x="184" y="136"/>
       <point x="188" y="130" type="curve" smooth="yes"/>
       <point x="277" y="-4" type="line" smooth="yes"/>
-      <point x="281" y="-9"/>
-      <point x="297" y="-10"/>
+      <point x="279" y="-7"/>
+      <point x="284" y="-8"/>
+      <point x="290" y="-8" type="curve" smooth="yes"/>
+      <point x="295" y="-8"/>
+      <point x="301" y="-7"/>
       <point x="304" y="-4" type="curve"/>
       <point x="336" y="31" type="line"/>
       <point x="429" y="131" type="line" smooth="yes"/>
-      <point x="435" y="138"/>
-      <point x="444" y="143"/>
+      <point x="432" y="135"/>
+      <point x="436" y="138"/>
+      <point x="441" y="138" type="curve" smooth="yes"/>
+      <point x="445" y="138"/>
+      <point x="449" y="136"/>
       <point x="454" y="130" type="curve" smooth="yes"/>
       <point x="564" y="-4" type="line" smooth="yes"/>
-      <point x="568" y="-9"/>
-      <point x="583" y="-11"/>
+      <point x="566" y="-7"/>
+      <point x="572" y="-9"/>
+      <point x="577" y="-9" type="curve" smooth="yes"/>
+      <point x="582" y="-9"/>
+      <point x="586" y="-7"/>
       <point x="589" y="-4" type="curve" smooth="yes"/>
       <point x="613" y="23" type="line"/>
       <point x="648" y="61" type="line"/>
@@ -49,25 +67,37 @@ ornamentPrecompSlideTrillBach
       <point x="686" y="-80" type="curve" smooth="yes"/>
       <point x="686" y="103" type="line"/>
       <point x="704" y="123" type="line" smooth="yes"/>
-      <point x="710" y="130"/>
-      <point x="719" y="135"/>
+      <point x="707" y="127"/>
+      <point x="711" y="130"/>
+      <point x="716" y="130" type="curve" smooth="yes"/>
+      <point x="720" y="130"/>
+      <point x="724" y="128"/>
       <point x="729" y="122" type="curve" smooth="yes"/>
       <point x="839" y="-12" type="line" smooth="yes"/>
-      <point x="843" y="-17"/>
-      <point x="859" y="-19"/>
+      <point x="841" y="-15"/>
+      <point x="847" y="-17"/>
+      <point x="852" y="-17" type="curve" smooth="yes"/>
+      <point x="857" y="-17"/>
+      <point x="862" y="-15"/>
       <point x="864" y="-12" type="curve" smooth="yes"/>
       <point x="990" y="167" type="line" smooth="yes"/>
-      <point x="997" y="177"/>
-      <point x="996" y="189"/>
-      <point x="988" y="194" type="curve" smooth="yes"/>
-      <point x="979" y="199"/>
-      <point x="971" y="196"/>
+      <point x="993" y="172"/>
+      <point x="995" y="177"/>
+      <point x="995" y="181" type="curve" smooth="yes"/>
+      <point x="995" y="189"/>
+      <point x="990" y="196"/>
+      <point x="980" y="196" type="curve" smooth="yes"/>
+      <point x="974" y="196"/>
+      <point x="969" y="193"/>
       <point x="964" y="187" type="curve" smooth="yes"/>
       <point x="947" y="164"/>
       <point x="938" y="153"/>
       <point x="898" y="106" type="curve" smooth="yes"/>
-      <point x="895" y="103"/>
-      <point x="882" y="102"/>
+      <point x="897" y="105"/>
+      <point x="893" y="104"/>
+      <point x="889" y="104" type="curve" smooth="yes"/>
+      <point x="884" y="104"/>
+      <point x="879" y="105"/>
       <point x="876" y="108" type="curve" smooth="yes"/>
       <point x="861" y="123"/>
       <point x="783" y="229"/>
@@ -92,8 +122,11 @@ ornamentPrecompSlideTrillBach
       <point x="640" y="138"/>
       <point x="632" y="128"/>
       <point x="622" y="117" type="curve" smooth="yes"/>
-      <point x="618" y="113"/>
-      <point x="605" y="112"/>
+      <point x="620" y="115"/>
+      <point x="615" y="113"/>
+      <point x="610" y="113" type="curve" smooth="yes"/>
+      <point x="606" y="113"/>
+      <point x="603" y="114"/>
       <point x="601" y="116" type="curve" smooth="yes"/>
       <point x="586" y="131"/>
       <point x="508" y="237"/>
@@ -131,7 +164,7 @@ ornamentPrecompSlideTrillBach
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-23 12:20:16 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

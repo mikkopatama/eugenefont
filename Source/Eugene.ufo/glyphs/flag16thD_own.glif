@@ -5,6 +5,7 @@
   <note>
 uniE243
 </note>
+  <image fileName="16thflagsstemdown.jpeg" xScale="50.72197" xyScale="0.88536" yxScale="-0.88536" yScale="50.72197" xOffset="-3442" yOffset="-181"/>
   <anchor x="0" y="-7" name="stemDownSW"/>
   <outline>
     <contour>
@@ -22,11 +23,20 @@ uniE243
       <point x="262" y="606"/>
       <point x="262" y="612"/>
       <point x="263" y="617" type="curve" smooth="yes"/>
-      <point x="269" y="693"/>
-      <point x="249" y="834"/>
+      <point x="264" y="627"/>
+      <point x="264" y="638"/>
+      <point x="264" y="649" type="curve" smooth="yes"/>
+      <point x="264" y="727"/>
+      <point x="248" y="837"/>
       <point x="244" y="856" type="curve" smooth="yes"/>
-      <point x="234" y="897"/>
-      <point x="213" y="888"/>
+      <point x="239" y="875"/>
+      <point x="232" y="883"/>
+      <point x="227" y="883" type="curve" smooth="yes"/>
+      <point x="222" y="883"/>
+      <point x="218" y="876"/>
+      <point x="218" y="864" type="curve" smooth="yes"/>
+      <point x="218" y="860"/>
+      <point x="218" y="856"/>
       <point x="219" y="852" type="curve" smooth="yes"/>
       <point x="224" y="832"/>
       <point x="239" y="732"/>
@@ -93,8 +103,11 @@ uniE243
       <point x="106" y="227"/>
       <point x="94" y="220"/>
       <point x="65" y="208" type="curve" smooth="yes"/>
-      <point x="50" y="202"/>
-      <point x="43" y="212"/>
+      <point x="62" y="207"/>
+      <point x="59" y="206"/>
+      <point x="57" y="206" type="curve" smooth="yes"/>
+      <point x="47" y="206"/>
+      <point x="43" y="214"/>
       <point x="43" y="223" type="curve" smooth="yes"/>
       <point x="43" y="262"/>
       <point x="74" y="319"/>
@@ -103,7 +116,7 @@ uniE243
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-07-28 08:07:06 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

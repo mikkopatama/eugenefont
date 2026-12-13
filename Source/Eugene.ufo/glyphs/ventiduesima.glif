@@ -67,11 +67,17 @@ ventiduesima
       <point x="92" y="340"/>
       <point x="83" y="328"/>
       <point x="74" y="317" type="curve" smooth="yes"/>
-      <point x="68" y="307"/>
-      <point x="61" y="297"/>
+      <point x="70" y="310"/>
+      <point x="65" y="304"/>
+      <point x="61" y="304" type="curve" smooth="yes"/>
+      <point x="59" y="304"/>
+      <point x="56" y="305"/>
       <point x="54" y="309" type="curve" smooth="yes"/>
-      <point x="42" y="335"/>
-      <point x="41" y="374"/>
+      <point x="48" y="322"/>
+      <point x="45" y="339"/>
+      <point x="45" y="354" type="curve" smooth="yes"/>
+      <point x="45" y="369"/>
+      <point x="48" y="382"/>
       <point x="54" y="389" type="curve" smooth="yes"/>
       <point x="67" y="405"/>
       <point x="88" y="421"/>
@@ -94,8 +100,11 @@ ventiduesima
       <point x="44" y="68"/>
       <point x="22" y="44"/>
       <point x="18" y="39" type="curve" smooth="yes"/>
-      <point x="4" y="23"/>
-      <point x="-1" y="0"/>
+      <point x="10" y="30"/>
+      <point x="5" y="18"/>
+      <point x="5" y="10" type="curve" smooth="yes"/>
+      <point x="5" y="4"/>
+      <point x="8" y="0"/>
     </contour>
     <contour>
       <point x="297" y="0" type="curve" smooth="yes"/>
@@ -158,11 +167,17 @@ ventiduesima
       <point x="375" y="340"/>
       <point x="366" y="328"/>
       <point x="357" y="317" type="curve" smooth="yes"/>
-      <point x="350" y="307"/>
-      <point x="344" y="297"/>
+      <point x="352" y="310"/>
+      <point x="348" y="304"/>
+      <point x="344" y="304" type="curve" smooth="yes"/>
+      <point x="341" y="304"/>
+      <point x="339" y="305"/>
       <point x="337" y="309" type="curve" smooth="yes"/>
-      <point x="325" y="335"/>
-      <point x="324" y="374"/>
+      <point x="331" y="322"/>
+      <point x="328" y="339"/>
+      <point x="328" y="354" type="curve" smooth="yes"/>
+      <point x="328" y="369"/>
+      <point x="331" y="382"/>
       <point x="337" y="389" type="curve" smooth="yes"/>
       <point x="349" y="405"/>
       <point x="371" y="421"/>
@@ -185,14 +200,17 @@ ventiduesima
       <point x="327" y="68"/>
       <point x="305" y="44"/>
       <point x="301" y="39" type="curve" smooth="yes"/>
-      <point x="287" y="23"/>
-      <point x="282" y="0"/>
+      <point x="293" y="30"/>
+      <point x="288" y="18"/>
+      <point x="288" y="10" type="curve" smooth="yes"/>
+      <point x="288" y="4"/>
+      <point x="291" y="0"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-11 10:27:22 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

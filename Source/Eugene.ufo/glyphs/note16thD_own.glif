@@ -12,11 +12,11 @@ note16thDown
       <point x="0" y="-957" type="line"/>
       <point x="20" y="-956" type="line"/>
       <point x="25" y="-116" type="line"/>
-      <point x="38" y="-128"/>
-      <point x="57" y="-136"/>
-      <point x="83" y="-139" type="curve" smooth="yes"/>
-      <point x="182" y="-150"/>
-      <point x="285" y="-60"/>
+      <point x="41" y="-130"/>
+      <point x="65" y="-140"/>
+      <point x="100" y="-140" type="curve" smooth="yes"/>
+      <point x="193" y="-140"/>
+      <point x="285" y="-55"/>
       <point x="285" y="30" type="curve" smooth="yes"/>
       <point x="285" y="66"/>
       <point x="272" y="131"/>
@@ -31,7 +31,7 @@ note16thDown
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-07-28 12:31:41 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

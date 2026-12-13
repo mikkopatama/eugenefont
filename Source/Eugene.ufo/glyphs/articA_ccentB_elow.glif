@@ -18,11 +18,14 @@ uniE4A1
       <point x="299" y="-94"/>
       <point x="155" y="-48"/>
       <point x="33" y="-2" type="curve" smooth="yes"/>
-      <point x="27" y="1"/>
-      <point x="16" y="2"/>
-      <point x="13" y="-5" type="curve" smooth="yes"/>
-      <point x="9" y="-12"/>
-      <point x="19" y="-21"/>
+      <point x="30" y="-1"/>
+      <point x="26" y="0"/>
+      <point x="23" y="0" type="curve" smooth="yes"/>
+      <point x="17" y="0"/>
+      <point x="12" y="-2"/>
+      <point x="12" y="-8" type="curve" smooth="yes"/>
+      <point x="12" y="-15"/>
+      <point x="20" y="-21"/>
       <point x="27" y="-24" type="curve" smooth="yes"/>
       <point x="30" y="-25"/>
       <point x="297" y="-119"/>
@@ -36,11 +39,17 @@ uniE4A1
       <point x="297" y="-145"/>
       <point x="16" y="-190"/>
       <point x="16" y="-190" type="curve" smooth="yes"/>
-      <point x="0" y="-194"/>
-      <point x="-2" y="-200"/>
+      <point x="4" y="-193"/>
+      <point x="0" y="-197"/>
+      <point x="0" y="-203" type="curve" smooth="yes"/>
+      <point x="0" y="-205"/>
+      <point x="0" y="-208"/>
       <point x="1" y="-210" type="curve" smooth="yes"/>
-      <point x="4" y="-218"/>
-      <point x="15" y="-218"/>
+      <point x="3" y="-216"/>
+      <point x="10" y="-217"/>
+      <point x="16" y="-217" type="curve" smooth="yes"/>
+      <point x="18" y="-217"/>
+      <point x="19" y="-217"/>
       <point x="21" y="-217" type="curve" smooth="yes"/>
       <point x="118" y="-200"/>
     </contour>
@@ -48,7 +57,7 @@ uniE4A1
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-03 12:27:55 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

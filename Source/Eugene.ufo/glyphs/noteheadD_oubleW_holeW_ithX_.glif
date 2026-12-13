@@ -3,7 +3,7 @@
   <advance width="580"/>
   <unicode hex="E0B4"/>
   <outline>
-    <component base="noteHeadDoubleWhole"/>
+    <component base="noteheadDoubleWhole"/>
     <contour>
       <point x="360" y="-117" type="line"/>
       <point x="373" y="-109" type="line"/>

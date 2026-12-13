@@ -42,8 +42,11 @@ uniEAA9
       <point x="256" y="69"/>
       <point x="245" y="60"/>
       <point x="233" y="55" type="curve" smooth="yes"/>
-      <point x="221" y="50"/>
-      <point x="212" y="52"/>
+      <point x="228" y="53"/>
+      <point x="224" y="52"/>
+      <point x="220" y="52" type="curve" smooth="yes"/>
+      <point x="214" y="52"/>
+      <point x="208" y="54"/>
       <point x="203" y="57" type="curve" smooth="yes"/>
       <point x="186" y="67"/>
       <point x="181" y="72"/>
@@ -55,7 +58,7 @@ uniEAA9
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-08 06:01:42 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

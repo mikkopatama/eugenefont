@@ -29,14 +29,17 @@ uniE4BA
       <point x="115" y="144"/>
       <point x="41" y="100"/>
       <point x="5" y="13" type="curve"/>
-      <point x="3" y="6"/>
-      <point x="2" y="1"/>
+      <point x="4" y="8"/>
+      <point x="3" y="4"/>
+      <point x="3" y="2" type="curve" smooth="yes"/>
+      <point x="3" y="1"/>
+      <point x="3" y="1"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-24 11:31:00 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

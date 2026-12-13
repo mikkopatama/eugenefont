@@ -9,8 +9,11 @@ uniEAAE
   <outline>
     <contour>
       <point x="240" y="-40" type="line" smooth="yes"/>
-      <point x="247" y="-43"/>
-      <point x="251" y="-39"/>
+      <point x="246" y="-42"/>
+      <point x="250" y="-40"/>
+      <point x="250" y="-35" type="curve" smooth="yes"/>
+      <point x="250" y="-34"/>
+      <point x="249" y="-32"/>
       <point x="249" y="-31" type="curve" smooth="yes"/>
       <point x="244" y="-10"/>
       <point x="233" y="2"/>
@@ -36,11 +39,11 @@ uniEAAE
       <point x="544" y="49"/>
       <point x="530" y="54"/>
       <point x="526" y="58" type="curve" smooth="yes"/>
-      <point x="509" y="76"/>
-      <point x="456" y="112"/>
-      <point x="411" y="115" type="curve" smooth="yes"/>
-      <point x="379" y="117"/>
-      <point x="361" y="109"/>
+      <point x="508" y="77"/>
+      <point x="449" y="115"/>
+      <point x="402" y="115" type="curve" smooth="yes"/>
+      <point x="375" y="115"/>
+      <point x="359" y="107"/>
       <point x="337" y="87" type="curve" smooth="yes"/>
       <point x="320" y="72"/>
       <point x="315" y="61"/>
@@ -54,19 +57,25 @@ uniEAAE
       <point x="233" y="92"/>
       <point x="245" y="122"/>
       <point x="250" y="145" type="curve" smooth="yes"/>
-      <point x="252" y="153"/>
-      <point x="248" y="158"/>
+      <point x="252" y="151"/>
+      <point x="250" y="155"/>
+      <point x="246" y="155" type="curve" smooth="yes"/>
+      <point x="244" y="155"/>
+      <point x="243" y="155"/>
       <point x="241" y="154" type="curve"/>
       <point x="5" y="68" type="line" smooth="yes"/>
-      <point x="-2" y="65"/>
-      <point x="-2" y="58"/>
+      <point x="1" y="66"/>
+      <point x="0" y="64"/>
+      <point x="0" y="61" type="curve" smooth="yes"/>
+      <point x="0" y="59"/>
+      <point x="1" y="56"/>
       <point x="4" y="54" type="curve"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-08 09:28:51 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

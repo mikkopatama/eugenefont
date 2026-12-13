@@ -16,8 +16,11 @@ stringsUpBow
       <point x="258" y="284"/>
       <point x="255" y="279" type="curve" smooth="yes"/>
       <point x="149" y="94" type="line" smooth="yes"/>
-      <point x="145" y="87"/>
-      <point x="139" y="87"/>
+      <point x="147" y="91"/>
+      <point x="145" y="89"/>
+      <point x="142" y="89" type="curve" smooth="yes"/>
+      <point x="140" y="89"/>
+      <point x="137" y="91"/>
       <point x="135" y="94" type="curve" smooth="yes"/>
       <point x="34" y="284" type="line" smooth="yes"/>
       <point x="31" y="290"/>
@@ -47,7 +50,7 @@ stringsUpBow
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-19 10:23:31 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

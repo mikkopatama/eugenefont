@@ -538,6 +538,10 @@
     <string>keyboardP_edalP_ed.glif</string>
     <key>keyboardPedalPedNoDot</key>
     <string>keyboardP_edalP_edN_oD_ot.glif</string>
+    <key>keyboardPedalS</key>
+    <string>keyboardP_edalS_.glif</string>
+    <key>keyboardPedalSost</key>
+    <string>keyboardP_edalS_ost.glif</string>
     <key>keyboardPedalUp</key>
     <string>keyboardP_edalU_p.glif</string>
     <key>metNote16thUp</key>
@@ -572,8 +576,6 @@
     <string>noteH_alfD_own.glif</string>
     <key>noteHalfUp</key>
     <string>noteH_alfU_p.glif</string>
-    <key>noteHeadDoubleWhole</key>
-    <string>noteH_eadD_oubleW_hole.glif</string>
     <key>noteHeadDoubleWhole.001</key>
     <string>noteH_eadD_oubleW_hole.001.glif</string>
     <key>noteQuarterDown</key>
@@ -618,6 +620,8 @@
     <string>noteheadD_iamondW_hiteW_ide.glif</string>
     <key>noteheadDiamondWhole</key>
     <string>noteheadD_iamondW_hole.glif</string>
+    <key>noteheadDoubleWhole</key>
+    <string>noteheadD_oubleW_hole.glif</string>
     <key>noteheadDoubleWholeOversized</key>
     <string>noteheadD_oubleW_holeO_versized.glif</string>
     <key>noteheadDoubleWholeWithX</key>
@@ -806,8 +810,8 @@
     <string>ornamentS_chleifer.glif</string>
     <key>ornamentShortTrill</key>
     <string>ornamentS_hortT_rill.glif</string>
-    <key>ornamentTreblement</key>
-    <string>ornamentT_reblement.glif</string>
+    <key>ornamentTremblement</key>
+    <string>ornamentT_remblement.glif</string>
     <key>ornamentTrill</key>
     <string>ornamentT_rill.glif</string>
     <key>ornamentTurn</key>

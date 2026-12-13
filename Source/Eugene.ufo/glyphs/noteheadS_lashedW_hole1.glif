@@ -6,8 +6,8 @@
 noteheadSlashedWhole1
 </note>
   <outline>
-    <component base="noteheadWhole" xOffset="5" identifier="72738D1E"/>
-    <component base="_ornamentPole" xScale="0.60229" xyScale="-0.86009" yScale="0.60229" yxScale="0.86009" xOffset="-321" yOffset="496" identifier="321367B5"/>
+    <component base="noteheadWhole" xOffset="5" identifier="785573B8"/>
+    <component base="_ornamentPole" xScale="0.60229" xyScale="-0.86009" yScale="0.60229" yxScale="0.86009" xOffset="-321" yOffset="496" identifier="9925B5E3"/>
   </outline>
   <lib>
     <dict>
@@ -15,12 +15,12 @@ noteheadSlashedWhole1
       <string>2026-07-28 09:43:40 +0000</string>
       <key>public.objectLibs</key>
       <dict>
-        <key>321367B5</key>
+        <key>785573B8</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>
         </dict>
-        <key>72738D1E</key>
+        <key>9925B5E3</key>
         <dict>
           <key>com.schriftgestaltung.alignment</key>
           <integer>-1</integer>

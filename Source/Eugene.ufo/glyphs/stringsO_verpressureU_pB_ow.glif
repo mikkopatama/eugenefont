@@ -16,8 +16,11 @@ uniE61C
       <point x="356" y="344"/>
       <point x="353" y="339" type="curve" smooth="yes"/>
       <point x="207" y="94" type="line" smooth="yes"/>
-      <point x="203" y="87"/>
-      <point x="197" y="87"/>
+      <point x="205" y="91"/>
+      <point x="203" y="89"/>
+      <point x="200" y="89" type="curve" smooth="yes"/>
+      <point x="198" y="89"/>
+      <point x="195" y="91"/>
       <point x="193" y="94" type="curve" smooth="yes"/>
       <point x="42" y="346" type="line" smooth="yes"/>
       <point x="39" y="352"/>
@@ -84,7 +87,7 @@ uniE61C
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-31 18:54:44 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

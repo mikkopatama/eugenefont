@@ -6,7 +6,7 @@
 uniF4BA
 </note>
   <outline>
-    <component base="noteHeadDoubleWhole" xScale="1.0611" yScale="1.0611"/>
+    <component base="noteheadDoubleWhole" xScale="1.0611" yScale="1.0611"/>
   </outline>
   <lib>
     <dict>

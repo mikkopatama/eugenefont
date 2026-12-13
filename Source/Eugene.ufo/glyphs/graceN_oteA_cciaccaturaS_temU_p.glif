@@ -7,13 +7,16 @@ graceNoteAcciaccaturaStemUp
 </note>
   <outline>
     <contour>
-      <point x="55" y="-88" type="curve" smooth="yes"/>
-      <point x="114" y="-89"/>
+      <point x="57" y="-88" type="curve" smooth="yes"/>
+      <point x="115" y="-88"/>
       <point x="177" y="-31"/>
       <point x="176" y="8" type="curve" smooth="yes"/>
       <point x="176" y="9" type="line" smooth="yes"/>
-      <point x="178" y="119"/>
-      <point x="178" y="219"/>
+      <point x="177" y="73"/>
+      <point x="178" y="134"/>
+      <point x="178" y="192" type="curve" smooth="yes"/>
+      <point x="178" y="233"/>
+      <point x="177" y="273"/>
       <point x="177" y="311" type="curve"/>
       <point x="240" y="347" type="line"/>
       <point x="250" y="339"/>
@@ -22,20 +25,26 @@ graceNoteAcciaccaturaStemUp
       <point x="282" y="298"/>
       <point x="291" y="280"/>
       <point x="295" y="239" type="curve" smooth="yes"/>
-      <point x="299" y="200"/>
-      <point x="295" y="155"/>
+      <point x="296" y="228"/>
+      <point x="297" y="216"/>
+      <point x="297" y="205" type="curve" smooth="yes"/>
+      <point x="297" y="176"/>
+      <point x="294" y="149"/>
       <point x="290" y="133" type="curve" smooth="yes"/>
-      <point x="287" y="118"/>
-      <point x="295" y="111"/>
+      <point x="288" y="124"/>
+      <point x="290" y="118"/>
+      <point x="293" y="118" type="curve" smooth="yes"/>
+      <point x="295" y="118"/>
+      <point x="297" y="121"/>
       <point x="298" y="129" type="curve" smooth="yes"/>
       <point x="302" y="148"/>
       <point x="303" y="154"/>
       <point x="305" y="170" type="curve" smooth="yes"/>
-      <point x="306" y="179"/>
-      <point x="307" y="196"/>
-      <point x="308" y="220" type="curve" smooth="yes"/>
-      <point x="309" y="277"/>
-      <point x="293" y="311"/>
+      <point x="306" y="180"/>
+      <point x="308" y="198"/>
+      <point x="308" y="225" type="curve" smooth="yes"/>
+      <point x="308" y="279"/>
+      <point x="293" y="312"/>
       <point x="277" y="342" type="curve" smooth="yes"/>
       <point x="274" y="348"/>
       <point x="270" y="355"/>
@@ -76,14 +85,17 @@ graceNoteAcciaccaturaStemUp
       <point x="158" y="300" type="line"/>
       <point x="158" y="89" type="line"/>
       <point x="156" y="52" type="line"/>
-      <point x="139" y="69"/>
-      <point x="112" y="80"/>
+      <point x="144" y="64"/>
+      <point x="126" y="73"/>
+      <point x="106" y="73" type="curve" smooth="yes"/>
+      <point x="98" y="73"/>
+      <point x="90" y="72"/>
       <point x="81" y="69" type="curve" smooth="yes"/>
-      <point x="31" y="54"/>
-      <point x="-1" y="12"/>
-      <point x="0" y="-31" type="curve" smooth="yes"/>
-      <point x="1" y="-68"/>
-      <point x="29" y="-88"/>
+      <point x="32" y="54"/>
+      <point x="0" y="13"/>
+      <point x="0" y="-29" type="curve" smooth="yes"/>
+      <point x="0" y="-68"/>
+      <point x="30" y="-88"/>
     </contour>
     <contour>
       <point x="177" y="341" type="line"/>
@@ -101,7 +113,7 @@ graceNoteAcciaccaturaStemUp
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-20 08:20:06 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

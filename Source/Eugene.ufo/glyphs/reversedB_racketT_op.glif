@@ -20,20 +20,26 @@ uniE005
       <point x="40" y="255"/>
       <point x="30" y="266"/>
       <point x="15" y="266" type="curve" smooth="yes"/>
-      <point x="2" y="266"/>
-      <point x="-2" y="257"/>
+      <point x="5" y="266"/>
+      <point x="0" y="260"/>
+      <point x="0" y="253" type="curve" smooth="yes"/>
+      <point x="0" y="250"/>
+      <point x="0" y="248"/>
       <point x="1" y="246" type="curve" smooth="yes"/>
       <point x="42" y="103"/>
       <point x="254" y="-52"/>
       <point x="371" y="-55" type="curve" smooth="yes"/>
-      <point x="415" y="-56"/>
-      <point x="469" y="-55"/>
+      <point x="386" y="-55"/>
+      <point x="401" y="-55"/>
+      <point x="416" y="-55" type="curve" smooth="yes"/>
+      <point x="446" y="-55"/>
+      <point x="473" y="-55"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-08 11:32:10 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

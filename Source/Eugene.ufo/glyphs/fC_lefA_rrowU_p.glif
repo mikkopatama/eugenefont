@@ -12,14 +12,17 @@ uniE062
       <point x="175" y="-513"/>
       <point x="329" y="-408"/>
       <point x="392" y="-325" type="curve" smooth="yes"/>
-      <point x="443" y="-259"/>
-      <point x="516" y="-107"/>
+      <point x="436" y="-268"/>
+      <point x="497" y="-146"/>
+      <point x="497" y="-40" type="curve" smooth="yes"/>
+      <point x="497" y="-24"/>
+      <point x="495" y="-8"/>
       <point x="492" y="8" type="curve"/>
-      <point x="469" y="161"/>
-      <point x="377" y="256"/>
-      <point x="230" y="260" type="curve" smooth="yes"/>
-      <point x="74" y="264"/>
-      <point x="3" y="116"/>
+      <point x="469" y="163"/>
+      <point x="375" y="260"/>
+      <point x="224" y="260" type="curve" smooth="yes"/>
+      <point x="72" y="260"/>
+      <point x="3" y="115"/>
       <point x="0" y="61" type="curve" smooth="yes"/>
       <point x="-6" y="-41"/>
       <point x="63" y="-107"/>
@@ -33,17 +36,20 @@ uniE062
       <point x="127" y="81"/>
       <point x="113" y="35"/>
       <point x="92" y="35" type="curve" smooth="yes"/>
-      <point x="76" y="35"/>
-      <point x="59" y="88"/>
+      <point x="79" y="35"/>
+      <point x="65" y="71"/>
+      <point x="65" y="97" type="curve" smooth="yes"/>
+      <point x="65" y="103"/>
+      <point x="66" y="108"/>
       <point x="67" y="112" type="curve" smooth="yes"/>
       <point x="75" y="135"/>
       <point x="108" y="229"/>
       <point x="209" y="228" type="curve"/>
-      <point x="323" y="219"/>
-      <point x="377" y="87"/>
-      <point x="373" y="-38" type="curve" smooth="yes"/>
-      <point x="370" y="-140"/>
-      <point x="345" y="-227"/>
+      <point x="319" y="219"/>
+      <point x="373" y="96"/>
+      <point x="373" y="-25" type="curve" smooth="yes"/>
+      <point x="373" y="-133"/>
+      <point x="347" y="-223"/>
       <point x="304" y="-313" type="curve" smooth="yes"/>
       <point x="279" y="-370"/>
       <point x="140" y="-484"/>
@@ -56,11 +62,11 @@ uniE062
     </contour>
     <contour>
       <point x="584" y="-165" type="curve" smooth="yes"/>
-      <point x="615" y="-164"/>
-      <point x="635" y="-143"/>
-      <point x="636" y="-115" type="curve" smooth="yes"/>
-      <point x="637" y="-80"/>
-      <point x="622" y="-55"/>
+      <point x="616" y="-164"/>
+      <point x="636" y="-141"/>
+      <point x="636" y="-112" type="curve" smooth="yes"/>
+      <point x="636" y="-78"/>
+      <point x="621" y="-55"/>
       <point x="585" y="-55" type="curve"/>
       <point x="557" y="-56"/>
       <point x="531" y="-87"/>
@@ -84,19 +90,28 @@ uniE062
     </contour>
     <contour>
       <point x="176" y="240" type="curve" smooth="yes"/>
-      <point x="174" y="230"/>
-      <point x="213" y="231"/>
+      <point x="175" y="235"/>
+      <point x="184" y="233"/>
+      <point x="193" y="233" type="curve" smooth="yes"/>
+      <point x="203" y="233"/>
+      <point x="213" y="235"/>
       <point x="214" y="240" type="curve" smooth="yes"/>
       <point x="215" y="249"/>
       <point x="219" y="281"/>
       <point x="226" y="281" type="curve" smooth="yes"/>
       <point x="283" y="280" type="line"/>
-      <point x="291" y="281"/>
-      <point x="294" y="289"/>
+      <point x="289" y="281"/>
+      <point x="293" y="286"/>
+      <point x="293" y="291" type="curve" smooth="yes"/>
+      <point x="293" y="292"/>
+      <point x="292" y="293"/>
       <point x="292" y="294" type="curve" smooth="yes"/>
       <point x="201" y="554" type="line" smooth="yes"/>
-      <point x="199" y="559"/>
-      <point x="199" y="563"/>
+      <point x="199" y="558"/>
+      <point x="199" y="562"/>
+      <point x="195" y="562" type="curve" smooth="yes"/>
+      <point x="195" y="562"/>
+      <point x="195" y="562"/>
       <point x="194" y="562" type="curve" smooth="yes"/>
       <point x="190" y="562"/>
       <point x="191" y="559"/>
@@ -114,7 +129,7 @@ uniE062
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-29 09:22:17 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

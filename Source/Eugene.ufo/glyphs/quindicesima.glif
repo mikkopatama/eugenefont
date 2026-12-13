@@ -21,8 +21,11 @@ quindicesima
       <point x="50" y="271"/>
       <point x="77" y="320"/>
       <point x="86" y="320" type="curve" smooth="yes"/>
-      <point x="94" y="320"/>
-      <point x="93" y="301"/>
+      <point x="92" y="320"/>
+      <point x="93" y="308"/>
+      <point x="93" y="299" type="curve" smooth="yes"/>
+      <point x="93" y="297"/>
+      <point x="93" y="295"/>
       <point x="93" y="294" type="curve" smooth="yes"/>
       <point x="93" y="57" type="line" smooth="yes"/>
       <point x="93" y="35"/>
@@ -80,11 +83,11 @@ quindicesima
       <point x="438" y="429"/>
       <point x="430" y="429" type="curve"/>
       <point x="395" y="429" type="line"/>
-      <point x="341" y="430"/>
-      <point x="270" y="436"/>
-      <point x="245" y="437" type="curve" smooth="yes"/>
-      <point x="226" y="438"/>
-      <point x="225" y="436"/>
+      <point x="333" y="430"/>
+      <point x="249" y="437"/>
+      <point x="237" y="437" type="curve" smooth="yes"/>
+      <point x="226" y="437"/>
+      <point x="225" y="435"/>
       <point x="225" y="430" type="curve" smooth="yes"/>
       <point x="225" y="231" type="line" smooth="yes"/>
       <point x="225" y="229"/>
@@ -108,8 +111,11 @@ quindicesima
       <point x="328" y="35"/>
       <point x="318" y="35"/>
       <point x="311" y="40" type="curve" smooth="yes"/>
-      <point x="298" y="47"/>
-      <point x="303" y="61"/>
+      <point x="305" y="44"/>
+      <point x="303" y="49"/>
+      <point x="303" y="54" type="curve" smooth="yes"/>
+      <point x="303" y="60"/>
+      <point x="305" y="65"/>
       <point x="306" y="69" type="curve" smooth="yes"/>
       <point x="307" y="71"/>
       <point x="308" y="73"/>
@@ -123,8 +129,11 @@ quindicesima
       <point x="238" y="160"/>
       <point x="230" y="139"/>
       <point x="224" y="115" type="curve" smooth="yes"/>
-      <point x="220" y="102"/>
-      <point x="224" y="82"/>
+      <point x="223" y="111"/>
+      <point x="222" y="106"/>
+      <point x="222" y="101" type="curve" smooth="yes"/>
+      <point x="222" y="91"/>
+      <point x="225" y="80"/>
       <point x="226" y="74" type="curve" smooth="yes"/>
       <point x="241" y="36"/>
       <point x="259" y="1"/>
@@ -149,7 +158,7 @@ quindicesima
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-11 10:27:08 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

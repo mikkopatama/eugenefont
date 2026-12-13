@@ -10,8 +10,11 @@ uniE260
     <contour>
       <point x="15" y="-190" type="curve" smooth="yes"/>
       <point x="15" y="-205" type="line" smooth="yes"/>
-      <point x="15" y="-214"/>
-      <point x="21" y="-215"/>
+      <point x="15" y="-210"/>
+      <point x="17" y="-213"/>
+      <point x="20" y="-213" type="curve" smooth="yes"/>
+      <point x="22" y="-213"/>
+      <point x="25" y="-211"/>
       <point x="28" y="-209" type="curve" smooth="yes"/>
       <point x="74" y="-170"/>
       <point x="233" y="-36"/>
@@ -22,8 +25,11 @@ uniE260
       <point x="118" y="140"/>
       <point x="61" y="94"/>
       <point x="52" y="94" type="curve" smooth="yes"/>
-      <point x="49" y="94"/>
-      <point x="50" y="116"/>
+      <point x="50" y="94"/>
+      <point x="50" y="102"/>
+      <point x="50" y="109" type="curve" smooth="yes"/>
+      <point x="50" y="114"/>
+      <point x="50" y="119"/>
       <point x="50" y="121" type="curve" smooth="yes"/>
       <point x="56" y="437" type="line" smooth="yes"/>
       <point x="56" y="448"/>
@@ -46,14 +52,17 @@ uniE260
       <point x="50" y="24"/>
       <point x="54" y="36"/>
       <point x="61" y="45" type="curve" smooth="yes"/>
-      <point x="73" y="61"/>
-      <point x="87" y="75"/>
-      <point x="104" y="77" type="curve" smooth="yes"/>
-      <point x="116" y="78"/>
-      <point x="129" y="78"/>
+      <point x="75" y="63"/>
+      <point x="91" y="77"/>
+      <point x="111" y="77" type="curve" smooth="yes"/>
+      <point x="121" y="77"/>
+      <point x="132" y="75"/>
       <point x="144" y="61" type="curve" smooth="yes"/>
-      <point x="157" y="47"/>
-      <point x="151" y="19"/>
+      <point x="149" y="56"/>
+      <point x="151" y="49"/>
+      <point x="151" y="41" type="curve" smooth="yes"/>
+      <point x="151" y="25"/>
+      <point x="143" y="1"/>
       <point x="129" y="-31" type="curve" smooth="yes"/>
       <point x="119" y="-53"/>
       <point x="85" y="-103"/>
@@ -62,7 +71,7 @@ uniE260
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-01 08:18:26 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

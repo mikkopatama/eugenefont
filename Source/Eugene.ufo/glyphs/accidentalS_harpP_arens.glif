@@ -47,10 +47,16 @@ uniF5EC
       <point x="385" y="-57"/>
       <point x="381" y="-58" type="curve" smooth="yes"/>
       <point x="354" y="-62" type="line"/>
-      <point x="348" y="-62"/>
-      <point x="351" y="-31"/>
+      <point x="351" y="-62"/>
+      <point x="350" y="-52"/>
+      <point x="350" y="-41" type="curve" smooth="yes"/>
+      <point x="350" y="-31"/>
+      <point x="350" y="-21"/>
       <point x="350" y="-13" type="curve" smooth="yes"/>
-      <point x="349" y="17"/>
+      <point x="350" y="-3"/>
+      <point x="350" y="11"/>
+      <point x="350" y="24" type="curve" smooth="yes"/>
+      <point x="350" y="52"/>
       <point x="350" y="80"/>
       <point x="350" y="80" type="curve"/>
       <point x="350" y="87"/>
@@ -67,8 +73,11 @@ uniF5EC
       <point x="390" y="201"/>
       <point x="383" y="200"/>
       <point x="355" y="194" type="curve"/>
-      <point x="348" y="194"/>
+      <point x="351" y="194"/>
+      <point x="350" y="201"/>
+      <point x="350" y="208" type="curve" smooth="yes"/>
       <point x="350" y="212"/>
+      <point x="350" y="216"/>
       <point x="350" y="219" type="curve" smooth="yes"/>
       <point x="350" y="317" type="line" smooth="yes"/>
       <point x="350" y="322"/>
@@ -111,8 +120,11 @@ uniF5EC
       <point x="156" y="44" type="curve"/>
       <point x="181" y="51" type="line"/>
       <point x="195" y="54" type="line" smooth="yes"/>
-      <point x="202" y="55"/>
-      <point x="201" y="30"/>
+      <point x="200" y="55"/>
+      <point x="201" y="40"/>
+      <point x="201" y="29" type="curve" smooth="yes"/>
+      <point x="201" y="26"/>
+      <point x="201" y="24"/>
       <point x="201" y="22" type="curve" smooth="yes"/>
       <point x="201" y="-77" type="line" smooth="yes"/>
       <point x="201" y="-88"/>
@@ -133,12 +145,18 @@ uniF5EC
       <point x="181" y="-210"/>
       <point x="183" y="-209"/>
       <point x="183" y="-209" type="curve"/>
-      <point x="191" y="-207"/>
-      <point x="201" y="-203"/>
+      <point x="189" y="-208"/>
+      <point x="195" y="-205"/>
+      <point x="198" y="-205" type="curve" smooth="yes"/>
+      <point x="200" y="-205"/>
+      <point x="201" y="-206"/>
       <point x="201" y="-207" type="curve" smooth="yes"/>
       <point x="201" y="-315" type="line" smooth="yes"/>
       <point x="201" y="-321"/>
-      <point x="207" y="-332"/>
+      <point x="206" y="-331"/>
+      <point x="213" y="-331" type="curve" smooth="yes"/>
+      <point x="213" y="-331"/>
+      <point x="214" y="-331"/>
     </contour>
     <contour>
       <point x="130" y="-248" type="curve"/>
@@ -182,8 +200,11 @@ uniF5EC
       <point x="239" y="62"/>
       <point x="262" y="71"/>
       <point x="305" y="77" type="curve" smooth="yes"/>
-      <point x="312" y="78"/>
-      <point x="315" y="80"/>
+      <point x="309" y="78"/>
+      <point x="311" y="78"/>
+      <point x="313" y="78" type="curve" smooth="yes"/>
+      <point x="315" y="78"/>
+      <point x="316" y="78"/>
       <point x="317" y="76" type="curve"/>
       <point x="316" y="21" type="line"/>
       <point x="316" y="-65" type="line"/>
@@ -222,7 +243,7 @@ uniF5EC
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-16 18:09:50 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

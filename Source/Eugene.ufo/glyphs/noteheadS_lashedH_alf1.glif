@@ -9,9 +9,9 @@ noteheadSlashedHalf1
   <anchor x="285" y="38" name="stemUpSE"/>
   <outline>
     <contour>
-      <point x="82" y="-133" type="curve" smooth="yes"/>
-      <point x="92" y="-133"/>
-      <point x="105" y="-132"/>
+      <point x="77" y="-133" type="curve" smooth="yes"/>
+      <point x="87" y="-133"/>
+      <point x="103" y="-132"/>
       <point x="114" y="-131" type="curve" smooth="yes"/>
       <point x="237" y="-115"/>
       <point x="285" y="-5"/>
@@ -23,18 +23,24 @@ noteheadSlashedHalf1
       <point x="276" y="81"/>
       <point x="269" y="91" type="curve"/>
       <point x="327" y="140" type="line" smooth="yes"/>
-      <point x="334" y="145"/>
-      <point x="334" y="157"/>
+      <point x="331" y="143"/>
+      <point x="333" y="147"/>
+      <point x="333" y="152" type="curve" smooth="yes"/>
+      <point x="333" y="156"/>
+      <point x="331" y="160"/>
       <point x="329" y="162" type="curve" smooth="yes"/>
-      <point x="323" y="170"/>
-      <point x="314" y="169"/>
+      <point x="326" y="166"/>
+      <point x="322" y="168"/>
+      <point x="319" y="168" type="curve" smooth="yes"/>
+      <point x="315" y="168"/>
+      <point x="312" y="166"/>
       <point x="309" y="163" type="curve"/>
       <point x="248" y="111" type="line"/>
-      <point x="235" y="120"/>
-      <point x="218" y="126"/>
-      <point x="199" y="128" type="curve" smooth="yes"/>
-      <point x="190" y="129"/>
-      <point x="178" y="129"/>
+      <point x="232" y="122"/>
+      <point x="209" y="129"/>
+      <point x="184" y="129" type="curve" smooth="yes"/>
+      <point x="179" y="129"/>
+      <point x="174" y="129"/>
       <point x="169" y="128" type="curve" smooth="yes"/>
       <point x="82" y="123"/>
       <point x="1" y="42"/>
@@ -44,15 +50,21 @@ noteheadSlashedHalf1
       <point x="5" y="-80"/>
       <point x="10" y="-91" type="curve"/>
       <point x="-46" y="-139" type="line"/>
-      <point x="-55" y="-145"/>
-      <point x="-56" y="-153"/>
+      <point x="-51" y="-143"/>
+      <point x="-54" y="-147"/>
+      <point x="-54" y="-151" type="curve" smooth="yes"/>
+      <point x="-54" y="-153"/>
+      <point x="-53" y="-155"/>
       <point x="-51" y="-157" type="curve"/>
-      <point x="-45" y="-164"/>
-      <point x="-34" y="-167"/>
+      <point x="-47" y="-162"/>
+      <point x="-41" y="-164"/>
+      <point x="-35" y="-164" type="curve" smooth="yes"/>
+      <point x="-32" y="-164"/>
+      <point x="-29" y="-164"/>
       <point x="-27" y="-162" type="curve" smooth="yes"/>
       <point x="27" y="-116" type="line"/>
-      <point x="41" y="-128"/>
-      <point x="57" y="-134"/>
+      <point x="40" y="-127"/>
+      <point x="55" y="-133"/>
     </contour>
     <contour>
       <point x="49" y="-98" type="curve"/>
@@ -91,7 +103,7 @@ noteheadSlashedHalf1
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-16 23:00:35 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

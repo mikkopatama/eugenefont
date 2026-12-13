@@ -5,21 +5,31 @@
   <note>
 uniE242
 </note>
+  <image fileName="16thnoteflagsstemup.jpeg" xScale="52.4774" xyScale="-0.45796" yxScale="0.45796" yScale="52.4774" xOffset="-876" yOffset="-2028"/>
   <anchor x="0" y="-9" name="stemUpNW"/>
   <outline>
     <contour>
       <point x="196" y="-647" type="curve" smooth="yes"/>
-      <point x="205" y="-667"/>
-      <point x="211" y="-694"/>
-      <point x="213" y="-741" type="curve" smooth="yes"/>
-      <point x="215" y="-789"/>
-      <point x="212" y="-805"/>
+      <point x="207" y="-671"/>
+      <point x="214" y="-704"/>
+      <point x="214" y="-768" type="curve" smooth="yes"/>
+      <point x="214" y="-796"/>
+      <point x="211" y="-809"/>
       <point x="208" y="-825" type="curve" smooth="yes"/>
-      <point x="201" y="-860"/>
-      <point x="225" y="-860"/>
+      <point x="207" y="-830"/>
+      <point x="207" y="-834"/>
+      <point x="207" y="-837" type="curve" smooth="yes"/>
+      <point x="207" y="-846"/>
+      <point x="210" y="-851"/>
+      <point x="214" y="-851" type="curve" smooth="yes"/>
+      <point x="221" y="-851"/>
+      <point x="230" y="-840"/>
       <point x="235" y="-819" type="curve" smooth="yes"/>
-      <point x="240" y="-797"/>
-      <point x="237" y="-709"/>
+      <point x="237" y="-812"/>
+      <point x="237" y="-797"/>
+      <point x="237" y="-778" type="curve" smooth="yes"/>
+      <point x="237" y="-741"/>
+      <point x="234" y="-687"/>
       <point x="229" y="-642" type="curve" smooth="yes"/>
       <point x="229" y="-639"/>
       <point x="228" y="-633"/>
@@ -60,8 +70,11 @@ uniE242
       <point x="83" y="-392"/>
       <point x="47" y="-333"/>
       <point x="47" y="-295" type="curve" smooth="yes"/>
-      <point x="47" y="-285"/>
-      <point x="54" y="-276"/>
+      <point x="47" y="-287"/>
+      <point x="52" y="-280"/>
+      <point x="60" y="-280" type="curve" smooth="yes"/>
+      <point x="61" y="-280"/>
+      <point x="64" y="-280"/>
       <point x="66" y="-281" type="curve" smooth="yes"/>
       <point x="93" y="-292"/>
       <point x="105" y="-299"/>
@@ -83,7 +96,7 @@ uniE242
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-07-28 09:44:13 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

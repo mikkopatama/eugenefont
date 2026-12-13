@@ -26,14 +26,17 @@ uniE61F
       <point x="0" y="206" type="curve"/>
       <point x="0" y="157" type="line"/>
       <point x="0" y="16" type="line"/>
-      <point x="0" y="10"/>
-      <point x="7" y="0"/>
+      <point x="0" y="11"/>
+      <point x="6" y="2"/>
+      <point x="11" y="2" type="curve" smooth="yes"/>
+      <point x="12" y="2"/>
+      <point x="12" y="2"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-31 18:55:29 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

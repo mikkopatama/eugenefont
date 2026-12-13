@@ -11,14 +11,17 @@ uniE4CE
       <point x="119" y="261"/>
       <point x="110" y="264"/>
       <point x="95" y="264" type="curve" smooth="yes"/>
-      <point x="51" y="264"/>
-      <point x="22" y="227"/>
-      <point x="24" y="201" type="curve" smooth="yes"/>
-      <point x="25" y="174"/>
-      <point x="56" y="145"/>
+      <point x="52" y="264"/>
+      <point x="24" y="229"/>
+      <point x="24" y="204" type="curve" smooth="yes"/>
+      <point x="24" y="176"/>
+      <point x="55" y="145"/>
       <point x="80" y="145" type="curve" smooth="yes"/>
-      <point x="102" y="145"/>
-      <point x="110" y="148"/>
+      <point x="93" y="145"/>
+      <point x="101" y="146"/>
+      <point x="106" y="146" type="curve" smooth="yes"/>
+      <point x="109" y="146"/>
+      <point x="110" y="146"/>
       <point x="110" y="144" type="curve" smooth="yes"/>
       <point x="110" y="134"/>
       <point x="111" y="122"/>
@@ -52,7 +55,7 @@ uniE4CE
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-27 15:30:18 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

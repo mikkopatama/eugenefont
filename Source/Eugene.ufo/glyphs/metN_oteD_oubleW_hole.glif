@@ -7,9 +7,9 @@ uniECA0
 </note>
   <outline>
     <contour>
-      <point x="290" y="128" type="curve" smooth="yes"/>
-      <point x="144.56" y="130.58"/>
-      <point x="93.72" y="79.54"/>
+      <point x="280" y="128" type="curve" smooth="yes"/>
+      <point x="142" y="128"/>
+      <point x="94" y="77"/>
       <point x="93.23" y="-9.08" type="curve"/>
       <point x="114.68" y="-96.93"/>
       <point x="168.02" y="-141.3"/>
@@ -17,8 +17,8 @@ uniECA0
       <point x="496.67" y="-141.3"/>
       <point x="507.56" y="-80.94"/>
       <point x="504.35" y="1.75" type="curve" smooth="yes"/>
-      <point x="498.88" y="61.13"/>
-      <point x="407.18" y="124.99"/>
+      <point x="499" y="63"/>
+      <point x="402" y="128"/>
     </contour>
     <contour>
       <point x="201.7" y="39.36" type="curve"/>
@@ -29,14 +29,20 @@ uniECA0
       <point x="272.22" y="86.28"/>
       <point x="362.4" y="45.24"/>
       <point x="402.04" y="-35.02" type="curve" smooth="yes"/>
-      <point x="405.24" y="-41.64"/>
-      <point x="404.51" y="-42.15"/>
+      <point x="404" y="-39"/>
+      <point x="404" y="-41"/>
+      <point x="404" y="-44" type="curve" smooth="yes"/>
+      <point x="404" y="-46"/>
+      <point x="404" y="-49"/>
       <point x="403.98" y="-54.35" type="curve" smooth="yes"/>
       <point x="402.26" y="-79.57"/>
       <point x="399.84" y="-80.69"/>
       <point x="361.69" y="-103.68" type="curve"/>
-      <point x="346.77" y="-106.37"/>
-      <point x="345.46" y="-106.85"/>
+      <point x="352" y="-105"/>
+      <point x="348" y="-106"/>
+      <point x="344" y="-106" type="curve" smooth="yes"/>
+      <point x="342" y="-106"/>
+      <point x="339" y="-106"/>
       <point x="335.08" y="-105.26" type="curve" smooth="yes"/>
       <point x="320.62" y="-103.04"/>
       <point x="320.95" y="-103.24"/>
@@ -50,8 +56,11 @@ uniECA0
       <point x="228.83" y="-17.79"/>
       <point x="215.34" y="-8.45"/>
       <point x="203.55" y="23.94" type="curve" smooth="yes"/>
-      <point x="200.68" y="31.84"/>
-      <point x="203.11" y="32.69"/>
+      <point x="201" y="30"/>
+      <point x="202" y="32"/>
+      <point x="202" y="35" type="curve" smooth="yes"/>
+      <point x="202" y="36"/>
+      <point x="202" y="38"/>
     </contour>
     <contour>
       <point x="22.01" y="154.99" type="curve" smooth="yes"/>
@@ -126,4 +135,10 @@ uniECA0
       <point x="595.01" y="154.99"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-12 13:30:21 +0000</string>
+    </dict>
+  </lib>
 </glyph>

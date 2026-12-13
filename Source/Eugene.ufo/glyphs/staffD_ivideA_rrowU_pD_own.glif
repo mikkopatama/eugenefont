@@ -16,12 +16,18 @@ uniE00D
       <point x="463" y="781"/>
       <point x="465" y="788" type="curve" smooth="yes"/>
       <point x="522" y="1005" type="line" smooth="yes"/>
-      <point x="524" y="1012"/>
-      <point x="520" y="1016"/>
+      <point x="524" y="1011"/>
+      <point x="521" y="1015"/>
+      <point x="516" y="1015" type="curve" smooth="yes"/>
+      <point x="515" y="1015"/>
+      <point x="514" y="1014"/>
       <point x="513" y="1014" type="curve" smooth="yes"/>
       <point x="296" y="957" type="line" smooth="yes"/>
-      <point x="289" y="955"/>
-      <point x="288" y="948"/>
+      <point x="292" y="956"/>
+      <point x="290" y="953"/>
+      <point x="290" y="950" type="curve" smooth="yes"/>
+      <point x="290" y="948"/>
+      <point x="291" y="945"/>
       <point x="293" y="943" type="curve" smooth="yes"/>
       <point x="359" y="877" type="line"/>
       <point x="5" y="523" type="line" smooth="yes"/>
@@ -37,18 +43,24 @@ uniE00D
       <point x="289" y="63"/>
       <point x="296" y="61" type="curve" smooth="yes"/>
       <point x="513" y="4" type="line" smooth="yes"/>
-      <point x="520" y="2"/>
-      <point x="524" y="6"/>
+      <point x="519" y="2"/>
+      <point x="523" y="5"/>
+      <point x="523" y="10" type="curve" smooth="yes"/>
+      <point x="523" y="11"/>
+      <point x="522" y="12"/>
       <point x="522" y="13" type="curve" smooth="yes"/>
       <point x="465" y="230" type="line" smooth="yes"/>
-      <point x="463" y="237"/>
-      <point x="456" y="238"/>
+      <point x="464" y="234"/>
+      <point x="461" y="236"/>
+      <point x="458" y="236" type="curve" smooth="yes"/>
+      <point x="456" y="236"/>
+      <point x="453" y="235"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-25 15:23:16 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

@@ -8,39 +8,51 @@ uniE05A
   <outline>
     <contour>
       <point x="241" y="-618" type="curve" smooth="yes"/>
-      <point x="295" y="-627"/>
-      <point x="351" y="-608"/>
+      <point x="250" y="-620"/>
+      <point x="260" y="-620"/>
+      <point x="269" y="-620" type="curve" smooth="yes"/>
+      <point x="314" y="-620"/>
+      <point x="358" y="-604"/>
       <point x="392" y="-582" type="curve" smooth="yes"/>
       <point x="427" y="-560"/>
-      <point x="493" y="-500"/>
-      <point x="492" y="-402" type="curve" smooth="yes"/>
-      <point x="493" y="-383"/>
-      <point x="492" y="-352"/>
+      <point x="492" y="-501"/>
+      <point x="492" y="-404" type="curve" smooth="yes"/>
+      <point x="492" y="-385"/>
+      <point x="492" y="-353"/>
       <point x="489" y="-334" type="curve" smooth="yes"/>
       <point x="471" y="-220" type="line"/>
-      <point x="561" y="-141"/>
-      <point x="599" y="-32"/>
-      <point x="602" y="54" type="curve" smooth="yes"/>
-      <point x="603" y="81"/>
-      <point x="600" y="136"/>
+      <point x="565" y="-138"/>
+      <point x="602" y="-23"/>
+      <point x="602" y="65" type="curve" smooth="yes"/>
+      <point x="602" y="94"/>
+      <point x="599" y="140"/>
       <point x="591" y="166" type="curve" smooth="yes"/>
       <point x="570" y="236"/>
       <point x="534" y="288"/>
       <point x="443" y="303" type="curve" smooth="yes"/>
-      <point x="426" y="306"/>
-      <point x="399" y="307"/>
+      <point x="433" y="305"/>
+      <point x="420" y="306"/>
+      <point x="407" y="306" type="curve" smooth="yes"/>
+      <point x="398" y="306"/>
+      <point x="390" y="305"/>
       <point x="383" y="304" type="curve" smooth="yes"/>
       <point x="352" y="298" type="line"/>
       <point x="341" y="360" type="line"/>
       <point x="337" y="398" type="line"/>
-      <point x="422" y="471"/>
-      <point x="574" y="724"/>
+      <point x="414" y="464"/>
+      <point x="547" y="680"/>
+      <point x="547" y="805" type="curve" smooth="yes"/>
+      <point x="547" y="818"/>
+      <point x="546" y="830"/>
       <point x="543" y="840" type="curve" smooth="yes"/>
       <point x="535" y="870"/>
       <point x="532" y="875"/>
       <point x="514" y="891" type="curve" smooth="yes"/>
-      <point x="503" y="900"/>
-      <point x="492" y="891"/>
+      <point x="511" y="894"/>
+      <point x="508" y="895"/>
+      <point x="505" y="895" type="curve" smooth="yes"/>
+      <point x="497" y="895"/>
+      <point x="492" y="888"/>
       <point x="492" y="882" type="curve" smooth="yes"/>
       <point x="492" y="853"/>
       <point x="510" y="850"/>
@@ -58,20 +70,29 @@ uniE05A
       <point x="302" y="771"/>
       <point x="309" y="772" type="curve" smooth="yes"/>
       <point x="366" y="780" type="line"/>
-      <point x="374" y="782"/>
-      <point x="375" y="790"/>
+      <point x="371" y="781"/>
+      <point x="374" y="785"/>
+      <point x="374" y="789" type="curve" smooth="yes"/>
+      <point x="374" y="791"/>
+      <point x="373" y="793"/>
       <point x="372" y="795" type="curve" smooth="yes"/>
       <point x="241" y="1038" type="line" smooth="yes"/>
       <point x="239" y="1042"/>
-      <point x="238" y="1046"/>
+      <point x="238" y="1045"/>
+      <point x="235" y="1045" type="curve" smooth="yes"/>
+      <point x="235" y="1045"/>
+      <point x="234" y="1045"/>
       <point x="234" y="1045" type="curve" smooth="yes"/>
       <point x="230" y="1044"/>
       <point x="231" y="1042"/>
       <point x="230" y="1037" type="curve" smooth="yes"/>
       <point x="182" y="769" type="line"/>
       <point x="182" y="762" type="line" smooth="yes"/>
-      <point x="182" y="756"/>
-      <point x="186" y="754"/>
+      <point x="182" y="757"/>
+      <point x="185" y="755"/>
+      <point x="189" y="755" type="curve" smooth="yes"/>
+      <point x="190" y="755"/>
+      <point x="191" y="755"/>
       <point x="192" y="755" type="curve" smooth="yes"/>
       <point x="253" y="764" type="line" smooth="yes"/>
       <point x="257" y="765"/>
@@ -91,8 +112,11 @@ uniE05A
       <point x="119" y="-183"/>
       <point x="189" y="-239"/>
       <point x="252" y="-251" type="curve" smooth="yes"/>
-      <point x="324" y="-265"/>
-      <point x="419" y="-244"/>
+      <point x="269" y="-254"/>
+      <point x="288" y="-256"/>
+      <point x="307" y="-256" type="curve" smooth="yes"/>
+      <point x="365" y="-256"/>
+      <point x="421" y="-243"/>
       <point x="428" y="-239" type="curve"/>
       <point x="450" y="-350"/>
       <point x="451" y="-382"/>
@@ -100,8 +124,11 @@ uniE05A
       <point x="451" y="-502"/>
       <point x="382" y="-552"/>
       <point x="321" y="-565" type="curve" smooth="yes"/>
-      <point x="294" y="-571"/>
-      <point x="247" y="-571"/>
+      <point x="310" y="-567"/>
+      <point x="296" y="-569"/>
+      <point x="283" y="-569" type="curve" smooth="yes"/>
+      <point x="264" y="-569"/>
+      <point x="247" y="-566"/>
       <point x="247" y="-558" type="curve" smooth="yes"/>
       <point x="247" y="-554"/>
       <point x="250" y="-550"/>
@@ -112,11 +139,11 @@ uniE05A
       <point x="292" y="-422"/>
       <point x="254" y="-380"/>
       <point x="207" y="-380" type="curve" smooth="yes"/>
-      <point x="160" y="-380"/>
-      <point x="123" y="-414"/>
-      <point x="115" y="-472" type="curve" smooth="yes"/>
-      <point x="103" y="-553"/>
-      <point x="166" y="-605"/>
+      <point x="155" y="-380"/>
+      <point x="114" y="-422"/>
+      <point x="114" y="-492" type="curve" smooth="yes"/>
+      <point x="114" y="-561"/>
+      <point x="172" y="-606"/>
     </contour>
     <contour>
       <point x="271" y="-213" type="curve"/>
@@ -134,26 +161,35 @@ uniE05A
       <point x="251" y="234"/>
       <point x="228" y="185"/>
       <point x="215" y="140" type="curve" smooth="yes"/>
-      <point x="200" y="89"/>
-      <point x="209" y="37"/>
+      <point x="209" y="121"/>
+      <point x="207" y="101"/>
+      <point x="207" y="82" type="curve" smooth="yes"/>
+      <point x="207" y="51"/>
+      <point x="213" y="20"/>
       <point x="220" y="-9" type="curve" smooth="yes"/>
       <point x="224" y="-24"/>
       <point x="228" y="-40"/>
       <point x="240" y="-40" type="curve" smooth="yes"/>
-      <point x="246" y="-40"/>
-      <point x="246" y="-25"/>
+      <point x="244" y="-40"/>
+      <point x="245" y="-32"/>
+      <point x="245" y="-23" type="curve" smooth="yes"/>
+      <point x="245" y="-20"/>
+      <point x="245" y="-16"/>
       <point x="245" y="-12" type="curve" smooth="yes"/>
-      <point x="242" y="16"/>
-      <point x="239" y="41"/>
-      <point x="242" y="64" type="curve" smooth="yes"/>
-      <point x="247" y="104"/>
-      <point x="272" y="152"/>
+      <point x="243" y="8"/>
+      <point x="241" y="26"/>
+      <point x="241" y="43" type="curve" smooth="yes"/>
+      <point x="241" y="85"/>
+      <point x="260" y="150"/>
       <point x="336" y="163" type="curve"/>
       <point x="337" y="149"/>
       <point x="402" y="-145"/>
       <point x="415" y="-195" type="curve"/>
-      <point x="358" y="-215"/>
-      <point x="314" y="-219"/>
+      <point x="374" y="-209"/>
+      <point x="339" y="-216"/>
+      <point x="307" y="-216" type="curve" smooth="yes"/>
+      <point x="295" y="-216"/>
+      <point x="283" y="-215"/>
     </contour>
     <contour>
       <point x="457" y="-170" type="curve"/>
@@ -175,7 +211,7 @@ uniE05A
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-27 18:36:45 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

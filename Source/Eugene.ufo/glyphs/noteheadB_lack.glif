@@ -5,6 +5,7 @@
   <note>
 uniE0A4
 </note>
+  <image fileName="16thflagsstemdown.jpeg" xScale="52.77709" xyScale="0.46058" yxScale="-0.46058" yScale="52.77709" xOffset="-3594" yOffset="-1202"/>
   <anchor x="0" y="-37" name="stemDownNW"/>
   <anchor x="285" y="25" name="stemUpSE"/>
   <outline>
@@ -16,17 +17,17 @@ uniE0A4
       <point x="285" y="66"/>
       <point x="272" y="131"/>
       <point x="200" y="131" type="curve" smooth="yes"/>
-      <point x="89" y="131"/>
-      <point x="-1" y="47"/>
-      <point x="0" y="-30" type="curve" smooth="yes"/>
-      <point x="-1" y="-103"/>
+      <point x="90" y="131"/>
+      <point x="0" y="48"/>
+      <point x="0" y="-29" type="curve" smooth="yes"/>
+      <point x="0" y="-103"/>
       <point x="23" y="-132"/>
     </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-07-27 19:36:53 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

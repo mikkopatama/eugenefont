@@ -7,8 +7,8 @@ uniE4C0
 </note>
   <outline>
     <contour>
-      <point x="272" y="230" type="curve" smooth="yes"/>
-      <point x="507" y="229"/>
+      <point x="270" y="230" type="curve" smooth="yes"/>
+      <point x="507" y="230"/>
       <point x="514" y="61"/>
       <point x="524" y="23" type="curve" smooth="yes"/>
       <point x="525" y="20"/>
@@ -42,7 +42,7 @@ uniE4C0
       <point x="35" y="21"/>
       <point x="36" y="25" type="curve" smooth="yes"/>
       <point x="48" y="66"/>
-      <point x="66" y="231"/>
+      <point x="66" y="230"/>
     </contour>
     <contour>
       <point x="327" y="57" type="curve" smooth="yes"/>
@@ -62,7 +62,7 @@ uniE4C0
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-17 08:09:01 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

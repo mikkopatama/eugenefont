@@ -11,36 +11,45 @@ uniE001
       <point x="94" y="500"/>
       <point x="88" y="505"/>
       <point x="70" y="506" type="curve" smooth="yes"/>
-      <point x="48" y="507"/>
-      <point x="29" y="540"/>
+      <point x="56" y="507"/>
+      <point x="44" y="519"/>
+      <point x="44" y="547" type="curve" smooth="yes"/>
+      <point x="44" y="564"/>
+      <point x="49" y="587"/>
       <point x="61" y="616" type="curve" smooth="yes"/>
-      <point x="74" y="646"/>
-      <point x="85" y="690"/>
-      <point x="89" y="734" type="curve" smooth="yes"/>
-      <point x="92" y="767"/>
-      <point x="88" y="808"/>
+      <point x="76" y="651"/>
+      <point x="90" y="706"/>
+      <point x="90" y="757" type="curve" smooth="yes"/>
+      <point x="90" y="785"/>
+      <point x="86" y="816"/>
       <point x="78" y="843" type="curve" smooth="yes"/>
       <point x="68" y="880"/>
       <point x="44" y="935"/>
       <point x="8" y="986" type="curve" smooth="yes"/>
       <point x="6" y="989"/>
-      <point x="3" y="992"/>
+      <point x="3" y="991"/>
       <point x="1" y="991" type="curve" smooth="yes"/>
-      <point x="-1" y="990"/>
-      <point x="0" y="987"/>
+      <point x="1" y="991"/>
+      <point x="0" y="991"/>
+      <point x="0" y="989" type="curve" smooth="yes"/>
+      <point x="0" y="988"/>
+      <point x="1" y="986"/>
       <point x="2" y="984" type="curve" smooth="yes"/>
       <point x="26" y="948"/>
       <point x="44" y="905"/>
       <point x="49" y="889" type="curve" smooth="yes"/>
-      <point x="54" y="874"/>
-      <point x="64" y="844"/>
-      <point x="63" y="811" type="curve" smooth="yes"/>
-      <point x="62" y="789"/>
-      <point x="55" y="750"/>
+      <point x="54" y="875"/>
+      <point x="63" y="847"/>
+      <point x="63" y="816" type="curve" smooth="yes"/>
+      <point x="63" y="795"/>
+      <point x="56" y="753"/>
       <point x="41" y="710" type="curve" smooth="yes"/>
       <point x="17" y="639" type="line" smooth="yes"/>
-      <point x="6" y="607"/>
-      <point x="-4" y="527"/>
+      <point x="13" y="627"/>
+      <point x="9" y="607"/>
+      <point x="9" y="585" type="curve" smooth="yes"/>
+      <point x="9" y="552"/>
+      <point x="19" y="516"/>
       <point x="54" y="498" type="curve" smooth="yes"/>
       <point x="56" y="497"/>
       <point x="56" y="497"/>
@@ -48,36 +57,42 @@ uniE001
       <point x="58" y="496"/>
       <point x="56" y="495"/>
       <point x="54" y="494" type="curve" smooth="yes"/>
-      <point x="-4" y="453"/>
-      <point x="6" y="404"/>
+      <point x="19" y="469"/>
+      <point x="9" y="441"/>
+      <point x="9" y="414" type="curve" smooth="yes"/>
+      <point x="9" y="397"/>
+      <point x="13" y="381"/>
       <point x="17" y="366" type="curve" smooth="yes"/>
       <point x="41" y="282" type="line" smooth="yes"/>
-      <point x="53" y="242"/>
-      <point x="62" y="203"/>
-      <point x="63" y="181" type="curve" smooth="yes"/>
-      <point x="64" y="148"/>
-      <point x="54" y="118"/>
+      <point x="54" y="239"/>
+      <point x="63" y="197"/>
+      <point x="63" y="176" type="curve" smooth="yes"/>
+      <point x="63" y="145"/>
+      <point x="54" y="117"/>
       <point x="49" y="103" type="curve" smooth="yes"/>
       <point x="44" y="87"/>
       <point x="26" y="44"/>
       <point x="2" y="8" type="curve" smooth="yes"/>
       <point x="0" y="5"/>
-      <point x="-1" y="2"/>
-      <point x="1" y="1" type="curve" smooth="yes"/>
-      <point x="3" y="0"/>
+      <point x="-1" y="1"/>
+      <point x="2" y="1" type="curve" smooth="yes"/>
+      <point x="4" y="1"/>
       <point x="6" y="3"/>
       <point x="8" y="6" type="curve" smooth="yes"/>
       <point x="44" y="57"/>
       <point x="68" y="112"/>
       <point x="78" y="149" type="curve" smooth="yes"/>
-      <point x="88" y="184"/>
-      <point x="92" y="225"/>
-      <point x="89" y="258" type="curve" smooth="yes"/>
-      <point x="85" y="302"/>
-      <point x="74" y="346"/>
+      <point x="86" y="176"/>
+      <point x="90" y="207"/>
+      <point x="90" y="235" type="curve" smooth="yes"/>
+      <point x="90" y="286"/>
+      <point x="76" y="341"/>
       <point x="61" y="376" type="curve" smooth="yes"/>
-      <point x="29" y="452"/>
-      <point x="48" y="485"/>
+      <point x="49" y="405"/>
+      <point x="44" y="428"/>
+      <point x="44" y="445" type="curve" smooth="yes"/>
+      <point x="44" y="473"/>
+      <point x="56" y="485"/>
       <point x="70" y="486" type="curve" smooth="yes"/>
       <point x="88" y="487"/>
       <point x="94" y="494"/>
@@ -86,7 +101,7 @@ uniE001
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-07 13:38:29 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

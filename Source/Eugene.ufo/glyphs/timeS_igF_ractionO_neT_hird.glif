@@ -9,18 +9,30 @@ uniE09A
     <contour>
       <point x="352" y="178" type="curve" smooth="yes"/>
       <point x="26" y="-148" type="line" smooth="yes"/>
-      <point x="16" y="-158"/>
-      <point x="16" y="-170"/>
+      <point x="21" y="-153"/>
+      <point x="18" y="-159"/>
+      <point x="18" y="-164" type="curve" smooth="yes"/>
+      <point x="18" y="-170"/>
+      <point x="21" y="-175"/>
       <point x="25" y="-179" type="curve" smooth="yes"/>
-      <point x="34" y="-188"/>
-      <point x="46" y="-188"/>
+      <point x="29" y="-183"/>
+      <point x="34" y="-186"/>
+      <point x="40" y="-186" type="curve" smooth="yes"/>
+      <point x="45" y="-186"/>
+      <point x="51" y="-183"/>
       <point x="56" y="-178" type="curve" smooth="yes"/>
       <point x="382" y="148" type="line" smooth="yes"/>
-      <point x="392" y="158"/>
-      <point x="392" y="170"/>
+      <point x="387" y="153"/>
+      <point x="390" y="159"/>
+      <point x="390" y="164" type="curve" smooth="yes"/>
+      <point x="390" y="170"/>
+      <point x="387" y="175"/>
       <point x="383" y="179" type="curve" smooth="yes"/>
-      <point x="374" y="188"/>
-      <point x="362" y="188"/>
+      <point x="379" y="183"/>
+      <point x="374" y="186"/>
+      <point x="368" y="186" type="curve" smooth="yes"/>
+      <point x="363" y="186"/>
+      <point x="357" y="183"/>
     </contour>
     <component base="timeSig1" xScale="0.481" yScale="0.481" xOffset="5" yOffset="130"/>
     <component base="timeSig3" xScale="0.5303" yScale="0.5303" xOffset="235" yOffset="-120"/>
@@ -28,7 +40,7 @@ uniE09A
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-25 11:46:50 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

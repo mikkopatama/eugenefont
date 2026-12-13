@@ -75,7 +75,7 @@ featureNames {
 sub noteheadBlack from [noteheadBlackOversized];
 sub noteheadHalf from [noteheadHalfOversized];
 sub noteheadWhole from [noteheadWholeOversized];
-sub noteHeadDoubleWhole from [noteheadDoubleWholeOversized];
+sub noteheadDoubleWhole from [noteheadDoubleWholeOversized];
 } ss05;
 
 feature salt {

@@ -11,8 +11,11 @@ uniE105
     <contour>
       <point x="175" y="68" type="curve" smooth="yes"/>
       <point x="175" y="108" type="line" smooth="yes"/>
-      <point x="175" y="118"/>
-      <point x="169" y="120"/>
+      <point x="175" y="114"/>
+      <point x="173" y="117"/>
+      <point x="170" y="117" type="curve" smooth="yes"/>
+      <point x="168" y="117"/>
+      <point x="165" y="115"/>
       <point x="162" y="112" type="curve" smooth="yes"/>
       <point x="2" y="-66" type="line" smooth="yes"/>
       <point x="1" y="-67"/>
@@ -27,4 +30,10 @@ uniE105
       <point x="175" y="63"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-12 13:30:21 +0000</string>
+    </dict>
+  </lib>
 </glyph>

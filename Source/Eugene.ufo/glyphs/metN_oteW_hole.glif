@@ -11,11 +11,17 @@ uniECA2
       <point x="173" y="-86"/>
       <point x="142" y="-47"/>
       <point x="120" y="-25" type="curve" smooth="yes"/>
-      <point x="68" y="25"/>
-      <point x="87" y="62"/>
+      <point x="96" y="-2"/>
+      <point x="87" y="18"/>
+      <point x="87" y="35" type="curve" smooth="yes"/>
+      <point x="87" y="55"/>
+      <point x="99" y="70"/>
       <point x="114" y="80" type="curve" smooth="yes"/>
-      <point x="143" y="99"/>
-      <point x="174" y="89"/>
+      <point x="124" y="87"/>
+      <point x="134" y="90"/>
+      <point x="145" y="90" type="curve" smooth="yes"/>
+      <point x="166" y="90"/>
+      <point x="188" y="78"/>
       <point x="216" y="58" type="curve" smooth="yes"/>
       <point x="239" y="41"/>
       <point x="281" y="6"/>
@@ -41,7 +47,7 @@ uniECA2
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-16 22:36:11 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

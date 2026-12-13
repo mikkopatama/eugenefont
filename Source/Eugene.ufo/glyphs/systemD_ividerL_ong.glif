@@ -33,8 +33,11 @@ uniE008
     <contour>
       <point x="1566" y="479" type="curve" smooth="yes"/>
       <point x="1566" y="648" type="line" smooth="yes"/>
-      <point x="1566" y="660"/>
-      <point x="1551" y="665"/>
+      <point x="1566" y="658"/>
+      <point x="1555" y="663"/>
+      <point x="1544" y="663" type="curve" smooth="yes"/>
+      <point x="1542" y="663"/>
+      <point x="1541" y="663"/>
       <point x="1539" y="663" type="curve" smooth="yes"/>
       <point x="1539" y="663"/>
       <point x="1528" y="661"/>
@@ -55,4 +58,10 @@ uniE008
       <point x="1566" y="468"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-12 13:30:21 +0000</string>
+    </dict>
+  </lib>
 </glyph>

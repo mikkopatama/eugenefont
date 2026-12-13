@@ -82,8 +82,11 @@ uniE566
       <point x="209" y="230"/>
       <point x="131" y="68"/>
       <point x="128" y="62" type="curve" smooth="yes"/>
-      <point x="124" y="54"/>
-      <point x="117" y="50"/>
+      <point x="124" y="55"/>
+      <point x="118" y="51"/>
+      <point x="112" y="51" type="curve" smooth="yes"/>
+      <point x="111" y="51"/>
+      <point x="111" y="51"/>
       <point x="110" y="51" type="curve" smooth="yes"/>
       <point x="105" y="52"/>
       <point x="104" y="58"/>
@@ -95,14 +98,20 @@ uniE566
       <point x="137" y="247"/>
       <point x="140" y="250"/>
       <point x="143" y="252" type="curve" smooth="yes"/>
-      <point x="148" y="256"/>
-      <point x="155" y="255"/>
+      <point x="146" y="255"/>
+      <point x="151" y="255"/>
+      <point x="160" y="255" type="curve" smooth="yes"/>
+      <point x="164" y="255"/>
+      <point x="170" y="255"/>
       <point x="177" y="255" type="curve" smooth="yes"/>
       <point x="193" y="255"/>
       <point x="197" y="255"/>
       <point x="205" y="255" type="curve" smooth="yes"/>
-      <point x="211" y="255"/>
-      <point x="214" y="291"/>
+      <point x="209" y="255"/>
+      <point x="211" y="269"/>
+      <point x="211" y="279" type="curve" smooth="yes"/>
+      <point x="211" y="286"/>
+      <point x="210" y="291"/>
       <point x="208" y="291" type="curve"/>
       <point x="199" y="291" type="line"/>
       <point x="170" y="291" type="line" smooth="yes"/>
@@ -145,11 +154,11 @@ uniE566
       <point x="58" y="252"/>
       <point x="59" y="249"/>
       <point x="58" y="245" type="curve" smooth="yes"/>
-      <point x="52" y="210"/>
-      <point x="16" y="58"/>
-      <point x="23" y="35" type="curve" smooth="yes"/>
-      <point x="27" y="21"/>
-      <point x="38" y="11"/>
+      <point x="53" y="213"/>
+      <point x="22" y="84"/>
+      <point x="22" y="44" type="curve" smooth="yes"/>
+      <point x="22" y="25"/>
+      <point x="35" y="12"/>
       <point x="51" y="6" type="curve" smooth="yes"/>
       <point x="60" y="2"/>
       <point x="73" y="-1"/>
@@ -158,7 +167,7 @@ uniE566
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-31 17:46:42 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

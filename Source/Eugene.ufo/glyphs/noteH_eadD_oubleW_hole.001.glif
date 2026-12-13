@@ -83,11 +83,17 @@ uniE0A0
       <point x="275" y="-92"/>
       <point x="241" y="-55"/>
       <point x="219" y="-32" type="curve" smooth="yes"/>
-      <point x="166" y="19"/>
-      <point x="187" y="59"/>
+      <point x="195" y="-9"/>
+      <point x="186" y="12"/>
+      <point x="186" y="30" type="curve" smooth="yes"/>
+      <point x="186" y="51"/>
+      <point x="198" y="67"/>
       <point x="212" y="76" type="curve" smooth="yes"/>
-      <point x="234" y="91"/>
-      <point x="274" y="84"/>
+      <point x="219" y="81"/>
+      <point x="229" y="84"/>
+      <point x="239" y="84" type="curve" smooth="yes"/>
+      <point x="261" y="84"/>
+      <point x="288" y="73"/>
       <point x="317" y="52" type="curve" smooth="yes"/>
       <point x="340" y="35"/>
       <point x="381" y="-4"/>
@@ -113,7 +119,7 @@ uniE0A0
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-06-01 08:33:50 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>

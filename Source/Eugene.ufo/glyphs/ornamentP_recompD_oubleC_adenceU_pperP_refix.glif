@@ -18,43 +18,67 @@ ornamentPrecompCadence
       <point x="351" y="51"/>
       <point x="402" y="106" type="curve"/>
       <point x="433" y="132" type="line" smooth="yes"/>
-      <point x="440" y="138"/>
-      <point x="448" y="143"/>
+      <point x="437" y="135"/>
+      <point x="441" y="138"/>
+      <point x="445" y="138" type="curve" smooth="yes"/>
+      <point x="449" y="138"/>
+      <point x="453" y="136"/>
       <point x="457" y="130" type="curve" smooth="yes"/>
       <point x="546" y="-4" type="line" smooth="yes"/>
-      <point x="550" y="-9"/>
-      <point x="566" y="-10"/>
+      <point x="548" y="-7"/>
+      <point x="553" y="-8"/>
+      <point x="559" y="-8" type="curve" smooth="yes"/>
+      <point x="564" y="-8"/>
+      <point x="570" y="-7"/>
       <point x="573" y="-4" type="curve"/>
       <point x="605" y="31" type="line"/>
       <point x="698" y="131" type="line" smooth="yes"/>
-      <point x="704" y="138"/>
-      <point x="713" y="143"/>
+      <point x="701" y="135"/>
+      <point x="705" y="138"/>
+      <point x="710" y="138" type="curve" smooth="yes"/>
+      <point x="714" y="138"/>
+      <point x="718" y="136"/>
       <point x="723" y="130" type="curve" smooth="yes"/>
       <point x="833" y="-4" type="line" smooth="yes"/>
-      <point x="837" y="-9"/>
-      <point x="852" y="-11"/>
+      <point x="835" y="-7"/>
+      <point x="841" y="-9"/>
+      <point x="846" y="-9" type="curve" smooth="yes"/>
+      <point x="851" y="-9"/>
+      <point x="855" y="-7"/>
       <point x="858" y="-4" type="curve" smooth="yes"/>
       <point x="882" y="23" type="line"/>
       <point x="973" y="123" type="line" smooth="yes"/>
-      <point x="979" y="130"/>
-      <point x="988" y="135"/>
+      <point x="976" y="127"/>
+      <point x="980" y="130"/>
+      <point x="985" y="130" type="curve" smooth="yes"/>
+      <point x="989" y="130"/>
+      <point x="993" y="128"/>
       <point x="998" y="122" type="curve" smooth="yes"/>
       <point x="1108" y="-12" type="line" smooth="yes"/>
-      <point x="1112" y="-17"/>
-      <point x="1128" y="-19"/>
+      <point x="1110" y="-15"/>
+      <point x="1116" y="-17"/>
+      <point x="1121" y="-17" type="curve" smooth="yes"/>
+      <point x="1126" y="-17"/>
+      <point x="1131" y="-15"/>
       <point x="1133" y="-12" type="curve" smooth="yes"/>
       <point x="1259" y="167" type="line" smooth="yes"/>
-      <point x="1266" y="177"/>
-      <point x="1265" y="189"/>
-      <point x="1257" y="194" type="curve" smooth="yes"/>
-      <point x="1248" y="199"/>
-      <point x="1240" y="196"/>
+      <point x="1262" y="172"/>
+      <point x="1264" y="177"/>
+      <point x="1264" y="181" type="curve" smooth="yes"/>
+      <point x="1264" y="189"/>
+      <point x="1259" y="196"/>
+      <point x="1249" y="196" type="curve" smooth="yes"/>
+      <point x="1243" y="196"/>
+      <point x="1238" y="193"/>
       <point x="1233" y="187" type="curve" smooth="yes"/>
       <point x="1216" y="164"/>
       <point x="1207" y="153"/>
       <point x="1167" y="106" type="curve" smooth="yes"/>
-      <point x="1164" y="103"/>
-      <point x="1151" y="102"/>
+      <point x="1166" y="105"/>
+      <point x="1162" y="104"/>
+      <point x="1158" y="104" type="curve" smooth="yes"/>
+      <point x="1153" y="104"/>
+      <point x="1148" y="105"/>
       <point x="1145" y="108" type="curve" smooth="yes"/>
       <point x="1130" y="123"/>
       <point x="1052" y="229"/>
@@ -68,8 +92,11 @@ ornamentPrecompCadence
       <point x="956" y="195"/>
       <point x="931" y="161"/>
       <point x="891" y="117" type="curve" smooth="yes"/>
-      <point x="887" y="113"/>
-      <point x="874" y="112"/>
+      <point x="889" y="115"/>
+      <point x="884" y="113"/>
+      <point x="879" y="113" type="curve" smooth="yes"/>
+      <point x="875" y="113"/>
+      <point x="872" y="114"/>
       <point x="870" y="116" type="curve" smooth="yes"/>
       <point x="855" y="131"/>
       <point x="777" y="237"/>
@@ -113,7 +140,7 @@ ornamentPrecompCadence
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-05-23 13:26:42 +0000</string>
+      <string>2026-12-12 13:30:21 +0000</string>
     </dict>
   </lib>
 </glyph>
